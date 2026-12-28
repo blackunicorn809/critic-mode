@@ -1,9 +1,23 @@
 {
   "name": "critic-mode",
+  "displayName": "Critic mode",
   "version": "1.0.0",
   "description": "An evidence-based critique of an app, website, document or service. It does real tasks, counts every tap, scores each area out of 10, checks whether old fixes really happened, and ends with ranked fixes and build briefs.",
   "author": {
     "name": "Allen Guerrero"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "homepage": "https://claude.ai/artifact/PpseCprAvBw1hh8vPQEhyM",
+  "repository": "https://github.com/blackunicorn809/critic-mode",
+  "documentationUrl": "https://github.com/blackunicorn809/critic-mode#readme",
+  "supportUrl": "https://github.com/blackunicorn809/critic-mode/issues",
+  "keywords": [
+    "critique",
+    "usability",
+    "ux-review",
+    "accessibility",
+    "app-review",
+    "design-review"
+  ]
 }
