@@ -1,0 +1,13 @@
+{
+  "name": "allen-guerrero-skills",
+  "owner": {
+    "name": "Allen Guerrero"
+  },
+  "plugins": [
+    {
+      "name": "critic-mode",
+      "source": "./",
+      "description": "An evidence-based critique of an app, website, document or service. It does real tasks, counts every tap, scores each area out of 10, checks whether old fixes really happened, and ends with ranked fixes and build briefs."
+    }
+  ]
+}
