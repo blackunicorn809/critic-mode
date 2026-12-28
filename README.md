@@ -15,9 +15,8 @@ This plugin is written instructions only. It has no program code, hooks or serve
 - **Reads:** the product you point it at, including its code, documents and earlier critique reports. It is told never to open secrets or files you marked private.
 - **Runs:** a copy of the product on your own computer with made-up data, opened in your installed Chrome, with outside traffic blocked. It is told never to touch a live site.
 - **Saves:** reports, screenshots, short recordings and test scripts in a folder in your project, plus one line in your decision log.
-- **Creates a page:** a private report page on your Claude account.
-- **Only in some runs:** deep reviews can look up public information about similar products, and can show screenshots of made-up data to a second AI tool that you set up and allowed. If you allow it, a review can read usage summaries your product already collects, by role and never by person.
-- **Weekly runs:** only if you say yes to setting one up.
+- **Only in some runs:** deep reviews can look up public information about similar products. If you allow it, a review can read usage summaries your product already collects, by role and never by person.
+- **Does not:** send your files or screenshots to any other service, install anything without asking, set up scheduled tasks, or change your computer's settings.
 
 ## Install
 
