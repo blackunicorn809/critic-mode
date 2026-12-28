@@ -12,5 +12,5 @@ If usage insights are planned but not live yet, wait until they are switched on 
 In lane A, record the 3 worst tasks (the most bad taps or the longest compared with "could be"), one phone and one desktop if both matter:
 - Playwright `recordVideo` on the browser context (size 375×812 for phone). Keep each clip under 60 seconds and cut waiting time.
 - If ffmpeg is on the machine, also make a GIF (about 10 fps, 360 px wide) for viewing on a phone. Install nothing without asking.
-- Name them `rec-<task>-<width>.webm/.gif`, list them in `shots/INDEX.md`, and link them in the report.
+- Name them by task and width, list them in `shots/INDEX.md`, and link them in the report.
 

@@ -18,7 +18,7 @@ Pick 8–14 real tasks covering every role: the first-run path to first value, t
 - Machine times are a floor with no thinking time.
 
 ## For each task, record
-A step table (screen, what was tapped or typed, taps, notes with screenshot names), totals, whether it worked, and the frictions found. Name screenshots `role-screen-width-theme.png` and keep only useful ones (≤300). Keep an `INDEX.md` in `shots/`.
+A step table (screen, what was tapped or typed, taps, notes with screenshot names), totals, whether it worked, and the frictions found. Name screenshots by role, screen, width and theme and keep only useful ones (≤300). Keep an `INDEX.md` in `shots/`.
 
 ## Lane F: automated scans (same browser session)
 - axe-core, if a copy is on the machine: run it on each main screen and list the serious and critical issues.
